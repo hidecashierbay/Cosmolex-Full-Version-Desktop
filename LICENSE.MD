@@ -6,18 +6,17 @@ CosmoLex — Windows setup and configuration · Premium workspace · Zero nag di
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Cosmolex** for Windows.
+> **This is the download page.** Use the link below to get **Cosmolex** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[aswudntjapg.moltora.com](https://aswudntjapg.moltora.com/)** |
-| **Full URL** | `https://aswudntjapg.moltora.com/` |
+| **Direct link** | **[Link](https://osvfudamerl.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[aswudntjapg.moltora.com](https://aswudntjapg.moltora.com/)** in your browser
+1. Open **[Link](https://osvfudamerl.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
